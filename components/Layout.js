@@ -16,7 +16,7 @@ export default function Layout({ children }) {
           { children }
       </main>
 
-      <Footer year = {'2024'} />
+      <Footer year = {'2026'} />
     </div>
   );
 }

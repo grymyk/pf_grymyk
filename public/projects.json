@@ -88,14 +88,14 @@
     "link": "https://buki.com.ua/user-136257/",
     "imgUrl": "/buki_logo.png",
     "id": "11",
-    "tools": ["Descrite Math", "Linear Algebra", "Analyis", "Probability"]
+    "tools": ["Discrete Math", "Linear Algebra", "Analyis", "Probability"]
   }, {
     "category": "tutorship",
     "title": "Preply",
     "description": "tutor website",
-    "link": "https://preply.com/en/?pref=MTExNTEwODc=&id=1757619662.829312&ep=w1",
+    "link": "https://preply.com/en/tutor/4253289",
     "imgUrl": "/preply_logo.png",
     "id": "12",
-    "tools": ["Descrite Math", "Linear Algebra", "Analyis", "Probability"]
+    "tools": ["Discrete Math", "Linear Algebra", "Analyis", "Probability"]
   }
 ]
