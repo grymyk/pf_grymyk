@@ -88,7 +88,7 @@
     "link": "https://buki.com.ua/user-136257/",
     "imgUrl": "/buki_logo.png",
     "id": "11",
-    "tools": ["Discrete Math", "Linear Algebra", "Analyis", "Probability"]
+    "tools": ["Discrete Math", "Linear Algebra", "Analysis", "Probability"]
   }, {
     "category": "tutorship",
     "title": "Preply",
@@ -96,6 +96,6 @@
     "link": "https://preply.com/en/tutor/4253289",
     "imgUrl": "/preply_logo.png",
     "id": "12",
-    "tools": ["Discrete Math", "Linear Algebra", "Analyis", "Probability"]
+    "tools": ["Discrete Math", "Linear Algebra", "Analysis", "Probability"]
   }
 ]
