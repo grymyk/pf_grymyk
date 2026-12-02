@@ -3,7 +3,7 @@
     "category": "software",
     "title": "Scandinaviantree",
     "description": "e-commerce retail of Nordic design",
-    "link": "http://scandinaviantree.com/",
+    "link": "https://scandinaviantree.com/",
     "imgUrl": "/scandinaviantree.png",
     "id": "1",
     "tools": ["Handlebars", "Sass", "jQuery", "PHP", "3D"]
@@ -18,7 +18,7 @@
   },  {
     "category": "software",
     "title": "Reform",
-    "description": "tool for construct scandinavian tree",
+    "description": "tool for constructing Scandinavian trees",
     "link": "https://grymyk.github.io/scandtree.former/",
     "imgUrl": "/stform.png",
     "id": "3",
@@ -38,7 +38,7 @@
     "link": "https://grymyk.github.io/build_layers/",
     "imgUrl": "/ovlay.png",
     "id": "5",
-    "tools": ["Geomerty", "MapboxJS", "Heroku", "AR"]
+    "tools": ["Geometry", "MapboxJS", "Heroku", "AR"]
   }, {
     "category": "software",
     "title": "Slot Machine",
@@ -53,7 +53,7 @@
     "imgUrl": "/itten.png",
     "title": "Itten",
     "category": "software",
-    "description": "platform for colour analisys",
+    "description": "platform for colour analysis",
     "tools": ["Sass", "ReactJS", "Colour Theory"]
     
   }, {
@@ -67,7 +67,7 @@
   }, {
     "category": "architecture",
     "title": "zine",
-    "description": "magaZine about wire's impact to building",
+    "description": "magaZine about wire's impact on buildings",
     "link": "/zine.pdf",
     "imgUrl": "/zine.png",
     "id": "9",
