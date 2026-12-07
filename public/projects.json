@@ -43,7 +43,7 @@
     "category": "software",
     "title": "Slot Machine",
     "description": "Slot Machine Game",
-    "link": "https://slot.grymyk.com/",
+    "link": "https://grymyk.github.io/slot/",
     "imgUrl": "/slot.png",
     "id": "6",
     "tools": ["Sass", "JavaScript", "Animations", "Slot"]
