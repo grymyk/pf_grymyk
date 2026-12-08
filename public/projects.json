@@ -97,5 +97,37 @@
     "imgUrl": "/preply_logo.png",
     "id": "12",
     "tools": ["Discrete Math", "Linear Algebra", "Analysis", "Probability"]
+  }, {
+    "category": "sketches",
+    "title": "Rathaus",
+    "description": "Bitterferd-Wolfen Rathaus",
+    "link": "https://www.instagram.com/p/DeP5-j_jVp2/",
+    "imgUrl": "/rathaus.jpg",
+    "id": "13",
+    "tools": ["Sketch", "Drawing", "Rathaus", "Bitterfeld"]
+  }, {
+    "category": "sketches",
+    "title": "Hotel",
+    "description": "Hotel Central",
+    "link": "https://www.instagram.com/reel/DdostIuN8uz/",
+    "imgUrl": "/hotel.jpg",
+    "id": "14",
+    "tools": ["Sketch", "Drawing", "Hotel", "Bitterfeld"]
+  }, {
+    "category": "sketches",
+    "title": "Klinikum",
+    "description": "Klinikum",
+    "link": "https://www.instagram.com/p/Deo2RRzjZFn/",
+    "imgUrl": "/klinikum.jpg",
+    "id": "15",
+    "tools": ["Sketch", "Drawing", "Klinikum", "Bitterfeld"]
+  }, {
+    "category": "sketches",
+    "title": "Eingangstor Klinikum",
+    "description": "Eingangstor Klinikum",
+    "link": "https://www.instagram.com/p/Deo2RRzjZFn/",
+    "imgUrl": "/tor_klinikum.jpg",
+    "id": "16",
+    "tools": ["Sketch", "Drawing", "Klinikum", "Bitterfeld"]
   }
 ]

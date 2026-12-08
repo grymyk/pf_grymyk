@@ -6,7 +6,8 @@ const FILTER_MAP = {
   All: () => true,
   Software: (card) => card.category === 'software',
   Architecture: (card) => card.category === 'architecture',
-  Tutorship: (card) => card.category === 'tutorship'
+  Tutorship: (card) => card.category === 'tutorship',
+  Sketches: (card) => card.category === 'sketches'
 };
 
 const FILTER_NAMES = Object.keys(FILTER_MAP);
@@ -25,7 +26,6 @@ export default function WorkCardListProject({ data }) {
 
     return (
         <div>
-      
             <div className="text-gray-500 text-4xl leading-none tracking-tight my-3 dark:text-gray-300 font-Spartan">
               Projects
             </div>
