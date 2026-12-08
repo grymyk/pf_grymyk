@@ -11,7 +11,7 @@ export default function WorkCardListHome({ data }) {
 
   return (
     <>
-      <div className="grid md:grid-cols-2 gap-8 lg:mt-8 pb-40 text-center">
+      <div className="grid md:grid-cols-2 gap-8 lg:mt-8 pb-40">
         {featured.map(({ tools, id, link, imgUrl, title, category, description }) => (
           <Card
             tools = { tools }
