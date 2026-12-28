@@ -3,17 +3,17 @@ import Card from './Card'
 import FilterButton from './FilterButton.js';
 
 const FILTER_MAP = {
-  All: () => true,
-  Software: (card) => card.category === 'software',
   Architecture: (card) => card.category === 'architecture',
+  Software: (card) => card.category === 'software',
+  Sketches: (card) => card.category === 'sketches',
   Tutorship: (card) => card.category === 'tutorship',
-  Sketches: (card) => card.category === 'sketches'
+  All: () => true,
 };
 
 const FILTER_NAMES = Object.keys(FILTER_MAP);
 
 export default function WorkCardListProject({ data }) {
-    const [filter, setFilter] = useState('All')
+    const [filter, setFilter] = useState('Architecture')
 
     const filterList = FILTER_NAMES.map( (name) => (
       <FilterButton

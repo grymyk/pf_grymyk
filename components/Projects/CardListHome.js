@@ -1,6 +1,6 @@
 import Card from './Card.js'
 
-const FEATURED_IDS = ["1", "8", "11", "13"];
+const FEATURED_IDS = ["8", "1", "13", "11"];
 
 export default function WorkCardListHome({ data }) {
   const featured = data
